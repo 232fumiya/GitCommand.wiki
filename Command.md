@@ -15,7 +15,8 @@ push先とかの情報確認したいとき<br>
 ####例：git remote -v<br>
 push先のURLを変更したい場合<br>
 ####例：git remote origin set-url "http:~~"<br>
-
+GitHubなどに最初にpushする際の設定<br>
+####例：git remote add リモート名　"http:~~"<br>
 ## rm<br>
 ファイルをステージングから取り除く<br>
 #### 例：git rm ファイル名<br>
