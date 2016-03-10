@@ -38,6 +38,6 @@ push先のURLを変更したい場合<br>
 
 ##push<br>
 ファイルをリモートにあげる<br>
-例：git push origin master<br>
+####例：git push origin master<br>
 originはリモートの設定<br>
 masterはBranch名<br>
