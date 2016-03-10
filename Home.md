@@ -16,5 +16,10 @@ push先とかの情報確認したいとき<br>
 push先のURLを変更したい場合<br>
 ####例：git remote origin set-url "http:~~"<br>
 
+## rm<br>
+ファイルをステージングから取り除く<br>
+#### 例：git rm ファイル名<br>
+フォルダごとさよならしたいとき<br>
+####例:git rm -r フォルダ名<br>
 
 
