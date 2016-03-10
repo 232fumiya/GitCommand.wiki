@@ -26,3 +26,18 @@ push先のURLを変更したい場合<br>
 ファイルの名前変更やパスの変更<br>
 #### 例：git mv 変更前の名前（パス）　変更後の名前（パス）
 
+##add<br>
+ファイルをステージングにあげる<br>
+####例:git add ファイル名<br>
+
+##commit<br>
+ファイルをコミットする<br>
+####例:git commit -a -m "めっせーじ"<br>
+-aを付けると変更ファイル全てコミット出来る<br>
+-m ""を付けるとコミットメッセージを直接入力出来る<br>
+
+##push<br>
+ファイルをリモートにあげる<br>
+例：git push origin master<br>
+originはリモートの設定<br>
+masterはBranch名<br>
