@@ -4,10 +4,17 @@
 user.nameで名前の変更<br>
 user.emailでメールアドレスの変更<br>
 ####例:git config --global user.name "なまえ"<br> 
+
 --globalはGit全体の設定になる。<br>
 ディレクトリ単位でアカウント切り替えするときは、対象ディレクトリで--globalを外してコマンド打てばよい。<br>
-####例:git config user.name "なまえ"<br>  
+####例:git config user.name "なまえ"<br>
 
+## remote<br>
+リモートの設定<br>
+push先とかの情報確認したいとき<br>
+例：git remote -v
+push先のURLを変更したい場合<br>
+例：git remote origin set-url "http:~~"<br>
 
 
 
