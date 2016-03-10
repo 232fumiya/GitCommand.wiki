@@ -12,9 +12,9 @@ user.emailでメールアドレスの変更<br>
 ## remote<br>
 リモートの設定<br>
 push先とかの情報確認したいとき<br>
-例：git remote -v
+####例：git remote -v<br>
 push先のURLを変更したい場合<br>
-例：git remote origin set-url "http:~~"<br>
+####例：git remote origin set-url "http:~~"<br>
 
 
 
