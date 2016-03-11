@@ -36,6 +36,8 @@ Gitのローカルリポジトリ作成<br>
 ##add<br>
 ファイルをステージングにあげる<br>
 ####例:git add ファイル名<br>
+--allでディレクトリ内を全部addする。<br>
+####例：git add --all<br>
 
 ##commit<br>
 ファイルをコミットする<br>
