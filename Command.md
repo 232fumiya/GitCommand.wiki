@@ -50,3 +50,10 @@ Gitのローカルリポジトリ作成<br>
 ####例：git push origin master<br>
 originはリモートの設定<br>
 masterはBranch名<br>
+##reset<br>
+--softコミットだけ取り消し<br>
+--hardコミットとワークディレクトリにも取り消し反映する
+####例：git reset --soft HEAD^<br>
+##<br>
+<br>
+####例：<br>
