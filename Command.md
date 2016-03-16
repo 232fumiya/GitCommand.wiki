@@ -54,6 +54,9 @@ masterはBranch名<br>
 --softコミットだけ取り消し<br>
 --hardコミットとワークディレクトリにも取り消し反映する
 ####例：git reset --soft HEAD^<br>
+##branch<br>
+ブランチの作成<br>
+####例：git branch ブランチ名<br>
 ##<br>
 <br>
 ####例：<br>
