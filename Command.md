@@ -48,7 +48,7 @@ Gitのローカルリポジトリ作成<br>
 ##push<br>
 ファイルをリモートにあげる<br>
 ####例：git push origin master<br>
-originはリモートの設定<br>
+originは[リモート]()の設定<br>
 masterはBranch名<br>
 ##reset<br>
 --softコミットだけ取り消し<br>
