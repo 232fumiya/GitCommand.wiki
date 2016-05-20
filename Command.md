@@ -52,7 +52,9 @@ originはリモートの設定<br>
 masterはBranch名<br>
 ##reset<br>
 --softコミットだけ取り消し<br>
---hardコミットとワークディレクトリにも取り消し反映する
+--hardコミットとワークディレクトリにも取り消し反映する<br>
+commitしまくってるとobjectフォルダの容量が溢れることがある。
+不要なcommitは取り消すと容量が溢れずに済む。
 ####例：git reset --soft HEAD^<br>
 ##branch<br>
 ブランチの作成<br>
