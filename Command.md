@@ -1,8 +1,10 @@
 よく使うGitコマンドまとめ
 
 ## alias<br>
-``git config --global alias.linelog 'log --oneline --graph --decorate'``
-
+``git log``をキレイにして表示できる
+``git config --global alias.ll 'log --oneline --graph --decorate'``
+non-fast-forwardでmergeするときに使う
+``git config --global alias.nff 'merge --no-ff'``
 
 ## config<br>
 user.nameで名前の変更<br>
