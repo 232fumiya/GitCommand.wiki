@@ -1,5 +1,9 @@
 よく使うGitコマンドまとめ
 
+## alias<br>
+``git config --global alias.linelog 'log --oneline --graph --decorate'``
+
+
 ## config<br>
 user.nameで名前の変更<br>
 user.emailでメールアドレスの変更<br>
