@@ -5,6 +5,8 @@
 ``git config --global alias.ll 'log --oneline --graph --decorate'``<br>
 non-fast-forwardでmergeするときに使う<br>
 ``git config --global alias.nff 'merge --no-ff'``<br>
+``git fetch upstream``を簡略化
+``git config --global alias.fu 'fetch upstream'``<br>
 
 ## config<br>
 user.nameで名前の変更<br>
